@@ -1,0 +1,7 @@
+0.0.0.0 apply.bluehighland-finance.com
+0.0.0.0 bluehighland-finance.com
+0.0.0.0 dvrhelper.anondns.net
+0.0.0.0 techsupport.anondns.net
+0.0.0.0 rustbot.anondns.net
+0.0.0.0 miraisucks.anondns.net
+0.0.0.0 flood.ink
